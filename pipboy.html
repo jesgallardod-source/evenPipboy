@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pip-Boy 3000 Interface</title>
+    <link rel="stylesheet" href="pipboy.css">
+</head>
+<body>
+    <div class="pipboy-container">
+        <!-- The CRT Scanline Overlay -->
+        <div class="scanlines"></div>
+        
+        <header class="navbar">
+            <ul class="nav-tabs">
+                <li class="active" data-target="stat">STAT</li>
+                <li data-target="inv">INV</li>
+                <li data-target="data">DATA</li>
+                <li data-target="map">MAP</li>
+                <li data-target="radio">RADIO</li>
+            </ul>
+        </header>
+
+        <main class="content">
+            <!-- STAT Screen -->
+            <div id="stat" class="tab-content active stats-screen">
+                <div class="vault-boy-container">
+                    <!-- Placeholder for the iconic Vault Boy -->
+                    <div class="vault-boy-placeholder"></div>
+                    <p class="status-label">LEVEL 24</p>
+                </div>
+                
+                <div class="attribute-list">
+                    <div class="stat-row"><span>STRENGTH</span> <span>7</span></div>
+                    <div class="stat-row"><span>PERCEPTION</span> <span>5</span></div>
+                    <div class="stat-row"><span>ENDURANCE</span> <span>6</span></div>
+                    <div class="stat-row"><span>CHARISMA</span> <span>4</span></div>
+                    <div class="stat-row"><span>INTELLIGENCE</span> <span>9</span></div>
+                    <div class="stat-row"><span>AGILITY</span> <span>6</span></div>
+                    <div class="stat-row"><span>LUCK</span> <span>5</span></div>
+                </div>
+            </div>
+
+            <!-- Placeholder Screens -->
+            <div id="inv" class="tab-content">
+                <div class="placeholder-content">Inventory: No items found.</div>
+            </div>
+            <div id="data" class="tab-content">
+                <div class="placeholder-content">Data: No quests active.</div>
+            </div>
+            <div id="map" class="tab-content">
+                <div class="placeholder-content">Map: Signal Lost...</div>
+            </div>
+            <div id="radio" class="tab-content">
+                <div class="placeholder-content">Radio: 94.7 GNR</div>
+            </div>
+        </main>
+
+        <footer class="status-bar">
+            <div class="hp-section">
+                <span>HP 180/180</span>
+                <div class="bar-container"><div class="bar-fill" style="width: 100%;"></div></div>
+            </div>
+            <div class="ap-section">
+                <span>Battery 75/100</span>
+                <div class="bar-container"><div class="bar-fill" style="width: 75%;"></div></div>
+            </div>
+        </footer>
+    </div>
+    <script src="pipboy.js"></script>
+</body>
+</html>
